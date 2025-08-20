@@ -135,6 +135,7 @@ int main(void)
         /* Blink LED four times */
         for (count = 0; count < LED_BLINK_COUNT; count++)
         {
+            // Updated to LED 2
             Cy_GPIO_Write(CYBSP_USER_LED_PORT, CYBSP_USER_LED_PIN, CYBSP_LED_STATE_ON); /* LED ON */
             Cy_SysLib_Delay(delay_led_blink);
             Cy_GPIO_Write(CYBSP_USER_LED_PORT, CYBSP_USER_LED_PIN, CYBSP_LED_STATE_OFF); /* LED ON */
